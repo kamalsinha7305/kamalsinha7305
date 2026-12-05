@@ -6,7 +6,10 @@ on:
   workflow_dispatch: # run manually from the Actions tab
   push:
     branches: [main]
-    paths: [".github/workflows/profile-3d.yml"]
+    paths:
+      - ".github/workflows/profile-3d.yml"
+      - ".github/profile-3d-settings.json"
+      - ".github/scripts/tint-languages.py"
 
 permissions:
   contents: write
@@ -24,6 +27,11 @@ jobs:
           # Swap in a personal access token secret here to include private-repo activity.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          # Custom midnight-blue palette; outputs profile-3d-contrib/profile-midnight.svg
+          SETTING_JSON: .github/profile-3d-settings.json
+
+      - name: Tint the language donut to the profile palette
+        run: python3 .github/scripts/tint-languages.py profile-3d-contrib/profile-midnight.svg
 
       - name: Commit & push
         run: |
