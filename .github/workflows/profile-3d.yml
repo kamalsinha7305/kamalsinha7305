@@ -9,7 +9,7 @@ on:
     paths:
       - ".github/workflows/profile-3d.yml"
       - ".github/profile-3d-settings.json"
-      - ".github/scripts/tint-languages.py"
+      - ".github/scripts/style-3d-graph.py"
 
 permissions:
   contents: write
@@ -30,8 +30,8 @@ jobs:
           # Custom midnight-blue palette; outputs profile-3d-contrib/profile-midnight.svg
           SETTING_JSON: .github/profile-3d-settings.json
 
-      - name: Tint the language donut to the profile palette
-        run: python3 .github/scripts/tint-languages.py profile-3d-contrib/profile-midnight.svg
+      - name: Match the graph to the profile style (blue donut, light card edge)
+        run: python3 .github/scripts/style-3d-graph.py profile-3d-contrib/profile-midnight.svg
 
       - name: Commit & push
         run: |

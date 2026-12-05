@@ -7,8 +7,8 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <linearGradient id="ln" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#2c4066" stop-opacity="0"/><stop offset=".5" stop-color="#2c4066"/>
-<stop offset="1" stop-color="#2c4066" stop-opacity="0"/></linearGradient>
+<stop offset="0" stop-color="#79a6dc" stop-opacity="0"/><stop offset=".5" stop-color="#a9c5ea" stop-opacity=".55"/>
+<stop offset="1" stop-color="#79a6dc" stop-opacity="0"/></linearGradient>
 <linearGradient id="beam" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
 <stop offset="0" stop-color="#79a6dc" stop-opacity="0"/><stop offset=".85" stop-color="#79a6dc" stop-opacity=".6"/>
 <stop offset="1" stop-color="#79a6dc" stop-opacity="0"/></linearGradient>
