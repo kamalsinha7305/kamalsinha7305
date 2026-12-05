@@ -4,14 +4,16 @@
 <defs><style>
 .run{animation:run 8s cubic-bezier(.45,0,.55,1) infinite}
 @keyframes run{0%{transform:translateX(-140px);opacity:0}10%{opacity:1}55%{transform:translateX(1020px);opacity:1}56%,100%{transform:translateX(1020px);opacity:0}}
+.gem{animation:gem 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes gem{0%,100%{transform:rotate(45deg) scale(1)}50%{transform:rotate(45deg) scale(1.25)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <linearGradient id="ln" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#79a6dc" stop-opacity="0"/><stop offset=".5" stop-color="#a9c5ea" stop-opacity=".55"/>
-<stop offset="1" stop-color="#79a6dc" stop-opacity="0"/></linearGradient>
+<stop offset="0" stop-color="#7cc4ec" stop-opacity="0"/><stop offset=".3" stop-color="#7cc4ec" stop-opacity=".5"/>
+<stop offset=".7" stop-color="#e8c46a" stop-opacity=".5"/><stop offset="1" stop-color="#e8c46a" stop-opacity="0"/></linearGradient>
 <linearGradient id="beam" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#79a6dc" stop-opacity="0"/><stop offset=".85" stop-color="#79a6dc" stop-opacity=".6"/>
-<stop offset="1" stop-color="#79a6dc" stop-opacity="0"/></linearGradient>
+<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".85" stop-color="#fff" stop-opacity=".7"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <linearGradient id="fade" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
 <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff"/><stop offset=".75" stop-color="#fff"/>
 <stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
@@ -19,5 +21,6 @@
 </defs>
 <line x1="0" y1="10" x2="1000" y2="10" stroke="url(#ln)"/>
 <g mask="url(#m)"><g class="run"><rect x="0" y="9.25" width="120" height="1.5" fill="url(#beam)"/></g></g>
-<rect x="496.5" y="6.5" width="7" height="7" fill="#05080f" stroke="#79a6dc" stroke-width="1.2" transform="rotate(45 500.0 10)"/>
+<circle cx="484.0" cy="10" r="1.6" fill="#7cc4ec"/><circle cx="516.0" cy="10" r="1.6" fill="#e8c46a"/>
+<rect x="496.5" y="6.5" width="7" height="7" fill="#05080f" stroke="#86d4b0" stroke-width="1.2" class="gem"/>
 </svg>
