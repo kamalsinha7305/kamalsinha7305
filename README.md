@@ -5,15 +5,15 @@
 
 <p align="center">
   <a href="https://github.com/kamalsinha7305">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1000&color=79A6DC&center=true&vCenter=true&width=760&height=42&lines=System+Engineer+%40+TCS;Full-Stack+Developer+%C2%B7+MERN+%2B+Next.js;Building+with+Generative+AI;B.Tech+ECE+Graduate+%E2%80%94+VIT+Vellore;BS+Data+Science+%E2%80%94+IIT+Madras+(Diploma+Level);Co-Founder+%40+Imaginum" alt="System Engineer @ TCS · Full-Stack Developer · GenAI · VIT Vellore ECE Graduate · IIT Madras BS Data Science (Diploma Level) · Co-Founder @ Imaginum" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1000&color=E8C46A&center=true&vCenter=true&width=760&height=42&lines=System+Engineer+%40+TCS;Full-Stack+Developer+%C2%B7+MERN+%2B+Next.js;Building+with+Generative+AI;B.Tech+ECE+Graduate+%E2%80%94+VIT+Vellore;BS+Data+Science+%E2%80%94+IIT+Madras+(Diploma+Level);Co-Founder+%40+Imaginum" alt="System Engineer @ TCS · Full-Stack Developer · GenAI · VIT Vellore ECE Graduate · IIT Madras BS Data Science (Diploma Level) · Co-Founder @ Imaginum" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kamal-sinha-7305ks23"><img src="https://img.shields.io/badge/LinkedIn-111A2E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2E5YzVlYSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
-  <a href="mailto:kamalsinha7305@gmail.com"><img src="https://img.shields.io/badge/Email-111A2E?style=for-the-badge&logo=gmail&logoColor=A9C5EA" alt="Email" /></a>
-  <a href="https://www.instagram.com/sinha_7305__/"><img src="https://img.shields.io/badge/Instagram-111A2E?style=for-the-badge&logo=instagram&logoColor=A9C5EA" alt="Instagram" /></a>
-  <a href="https://imaginumorg.vercel.app/"><img src="https://img.shields.io/badge/Imaginum-111A2E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2E5YzVlYSIgZD0iTTEyIDBsMi42IDkuNEwyNCAxMmwtOS40IDIuNkwxMiAyNGwtMi42LTkuNEwwIDEybDkuNC0yLjZ6Ii8%2BPC9zdmc%2B" alt="Imaginum" /></a>
+  <a href="https://www.linkedin.com/in/kamal-sinha-7305ks23"><img src="https://img.shields.io/badge/LinkedIn-111A2E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzdjYzRlYyIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="mailto:kamalsinha7305@gmail.com"><img src="https://img.shields.io/badge/Email-111A2E?style=for-the-badge&logo=gmail&logoColor=EC9A7F" alt="Email" /></a>
+  <a href="https://www.instagram.com/sinha_7305__/"><img src="https://img.shields.io/badge/Instagram-111A2E?style=for-the-badge&logo=instagram&logoColor=E98FA6" alt="Instagram" /></a>
+  <a href="https://imaginumorg.vercel.app/"><img src="https://img.shields.io/badge/Imaginum-111A2E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2U4YzQ2YSIgZD0iTTEyIDBsMi42IDkuNEwyNCAxMmwtOS40IDIuNkwxMiAyNGwtMi42LTkuNEwwIDEybDkuNC0yLjZ6Ii8%2BPC9zdmc%2B" alt="Imaginum" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -131,7 +131,7 @@ An OLX-style marketplace built for VIT students to buy and sell within campus.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kamalsinha7305&border_radius=14&background=0A1120&border=5B7BA6&stroke=2B3F61&ring=79A6DC&fire=A9C5EA&currStreakNum=E6EDF7&currStreakLabel=79A6DC&sideNums=E6EDF7&sideLabels=A3B1C6&dates=6B7A93" width="82%" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=kamalsinha7305&border_radius=14&background=0A1120&border=5B7BA6&stroke=2B3F61&ring=E8C46A&fire=EC9A7F&currStreakNum=E6EDF7&currStreakLabel=E8C46A&sideNums=E6EDF7&sideLabels=7CC4EC&dates=6B7A93" width="82%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
@@ -148,5 +148,5 @@ An OLX-style marketplace built for VIT students to buy and sell within campus.
 </p>
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=kamalsinha7305.kamalsinha7305&left_text=visitors&left_color=%23111a2e&right_color=%23284a78" alt="visitor count" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=kamalsinha7305.kamalsinha7305&left_text=visitors&left_color=%23111a2e&right_color=%233570a0" alt="visitor count" />
 </p>

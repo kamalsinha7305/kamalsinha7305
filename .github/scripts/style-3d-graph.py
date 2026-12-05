@@ -1,25 +1,25 @@
 """Match the generated 3D contribution SVG to the profile's style.
 
 1. Recolor the language donut (always painted in GitHub's language colors) into the
-   profile's single steel-blue palette.
-2. Turn the flat background into a rounded card with the same light edge as the
-   other README cards.
-Safe to run more than once on the same file.
+   profile's muted accent palette: sky, gold, mint, coral, teal, rose.
+2. Turn the flat background into a rounded card with the same light edge and
+   sky-to-gold top highlight as the other README cards.
+Safe to run more than once on the same file, and upgrades a card framed by an older version.
 usage: python3 style-3d-graph.py <svg> [<svg> ...]
 """
 import re
 import sys
 from pathlib import Path
 
-# largest language first: a calm mid-blue, then alternating light/dark so slices stay distinct
-SHADES = ["#3d6aa3", "#a9c5ea", "#284a78", "#79a6dc", "#2c4066", "#22314d"]
+# largest language first
+SHADES = ["#7cc4ec", "#e8c46a", "#86d4b0", "#ec9a7f", "#6dcdcf", "#e98fa6"]
 LEGEND = re.compile(r'fill="(#[0-9a-fA-F]{3,8})" class="stroke-bg"')
 SLICE = re.compile(r'style="fill: (#[0-9a-fA-F]{3,8});" class="stroke-bg"')
-BACKGROUND = re.compile(r'<rect x="0" y="0" width="(\d+(?:\.\d+)?)" height="(\d+(?:\.\d+)?)" class="fill-bg"></rect>')
-EDGE = ('<defs><linearGradient id="card-edge" x1="0" y1="0" x2="0" y2="1">'
-        '<stop offset="0" stop-color="#a9c5ea" stop-opacity=".75"/>'
-        '<stop offset=".5" stop-color="#79a6dc" stop-opacity=".42"/>'
-        '<stop offset="1" stop-color="#79a6dc" stop-opacity=".28"/></linearGradient></defs>')
+SIZE = re.compile(r'<svg[^>]*\bwidth="(\d+(?:\.\d+)?)"[^>]*\bheight="(\d+(?:\.\d+)?)"')
+BACKGROUND = re.compile(
+    r'<defs><linearGradient id="card-edge".*?</rect>(?:<line id="card-top"[^>]*/>)?'  # framed by this script before
+    r'|<rect x="0" y="0" width="\d+(?:\.\d+)?" height="\d+(?:\.\d+)?" class="fill-bg"></rect>',  # fresh from the action
+    re.S)
 
 
 def tint(svg):
@@ -34,11 +34,19 @@ def tint(svg):
 
 
 def frame(svg):
-    def card(m):
-        w, h = float(m.group(1)), float(m.group(2))
-        return (f'{EDGE}<rect x="1" y="1" width="{w - 2:g}" height="{h - 2:g}" rx="18" class="fill-bg" '
-                f'stroke="url(#card-edge)" stroke-width="2"></rect>')
-    return BACKGROUND.subn(card, svg, count=1)
+    w, h = (float(v) for v in SIZE.search(svg).groups())
+    card = ('<defs><linearGradient id="card-edge" x1="0" y1="0" x2="0" y2="1">'
+            '<stop offset="0" stop-color="#a9c5ea" stop-opacity=".7"/>'
+            '<stop offset=".5" stop-color="#79a6dc" stop-opacity=".4"/>'
+            '<stop offset="1" stop-color="#79a6dc" stop-opacity=".26"/></linearGradient>'
+            f'<linearGradient id="card-topline" x1="0" y1="0" x2="{w:g}" y2="0" gradientUnits="userSpaceOnUse">'
+            '<stop offset=".08" stop-color="#7cc4ec" stop-opacity="0"/><stop offset=".38" stop-color="#7cc4ec" stop-opacity=".85"/>'
+            '<stop offset=".62" stop-color="#e8c46a" stop-opacity=".85"/><stop offset=".92" stop-color="#e8c46a" stop-opacity="0"/>'
+            '</linearGradient></defs>'
+            f'<rect x="1" y="1" width="{w - 2:g}" height="{h - 2:g}" rx="18" class="fill-bg" '
+            'stroke="url(#card-edge)" stroke-width="2"></rect>'
+            f'<line id="card-top" x1="18" y1="1.2" x2="{w - 18:g}" y2="1.2" stroke="url(#card-topline)" stroke-width="1.6"/>')
+    return BACKGROUND.subn(lambda m: card, svg, count=1)
 
 
 for name in sys.argv[1:]:

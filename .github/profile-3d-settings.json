@@ -5,7 +5,13 @@
   "foregroundColor": "#a3b1c6",
   "strongColor": "#e6edf7",
   "weakColor": "#6b7a93",
-  "radarColor": "#79a6dc",
+  "radarColor": "#e8c46a",
   "growingAnimation": true,
-  "contribColors": ["#141d30", "#1b2f4f", "#284a78", "#3d6aa3", "#79a6dc"]
+  "contribColors": [
+    "#141d30",
+    "#1d3a5c",
+    "#3570a0",
+    "#7cc4ec",
+    "#e8c46a"
+  ]
 }
