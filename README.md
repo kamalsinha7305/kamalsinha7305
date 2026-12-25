@@ -131,7 +131,8 @@ An OLX-style marketplace built for VIT students to buy and sell within campus.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kamalsinha7305&border_radius=14&background=0A1120&border=5B7BA6&stroke=2B3F61&ring=E8C46A&fire=EC9A7F&currStreakNum=E6EDF7&currStreakLabel=E8C46A&sideNums=E6EDF7&sideLabels=7CC4EC&dates=6B7A93" width="82%" alt="GitHub contribution streak" />
+  <img src="./profile-3d-contrib/github-stats.svg" width="49%" alt="GitHub stats with rank grade" />
+  <img src="https://streak-stats.demolab.com?user=kamalsinha7305&border_radius=14&background=0A1120&border=5B7BA6&stroke=2B3F61&ring=E8C46A&fire=EC9A7F&currStreakNum=E6EDF7&currStreakLabel=E8C46A&sideNums=E6EDF7&sideLabels=7CC4EC&dates=6B7A93" width="49%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">

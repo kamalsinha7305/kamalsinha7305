@@ -10,6 +10,7 @@ on:
       - ".github/workflows/profile-3d.yml"
       - ".github/profile-3d-settings.json"
       - ".github/scripts/style-3d-graph.py"
+      - ".github/scripts/stats-card.py"
 
 permissions:
   contents: write
@@ -33,12 +34,17 @@ jobs:
       - name: Match the graph to the profile style (blue donut, light card edge)
         run: python3 .github/scripts/style-3d-graph.py profile-3d-contrib/profile-midnight.svg
 
+      - name: Generate the stats card with rank grade
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/stats-card.py ${{ github.repository_owner }} profile-3d-contrib/github-stats.svg
+
       - name: Commit & push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
-          if git commit -m "chore: refresh 3D contribution graph"; then
+          if git commit -m "chore: refresh 3D graph and stats card"; then
             git pull --rebase
             git push
           fi
