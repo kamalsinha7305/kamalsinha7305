@@ -29,5 +29,5 @@ text{font:400 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif}
 <circle class="ring" cx="395" cy="104" r="46" fill="none" stroke="url(#arc)" stroke-width="6" stroke-linecap="round" transform="rotate(-90 395 104)"/>
 <g class="grade"><text x="395" y="114" text-anchor="middle" fill="#e6edf7" style="font-size:30px;font-weight:700">B-</text></g>
 <text x="395" y="174" text-anchor="middle" fill="#6b7a93" style="font-size:11px;letter-spacing:1px">TOP 68%</text>
-<text x="479" y="185" text-anchor="end" fill="#6b7a93" opacity=".6" style="font-size:9px">updated Dec 30, 2026</text>
+<text x="479" y="185" text-anchor="end" fill="#6b7a93" opacity=".6" style="font-size:9px">updated Dec 31, 2026</text>
 </svg>
